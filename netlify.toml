@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Variáveis obrigatórias — configure em: Netlify > Site > Environment variables
+# VITE_SUPABASE_URL       = https://xxxx.supabase.co
+# VITE_SUPABASE_ANON_KEY  = sb_publishable_...
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
